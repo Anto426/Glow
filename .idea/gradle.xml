@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <compositeConfiguration>
+          <compositeBuild compositeDefinitionSource="SCRIPT">
+            <builds>
+              <build path="$PROJECT_DIR$/../GloSdk" name="GloSdk">
+                <projects>
+                  <project path="$PROJECT_DIR$/../GloSdk" />
+                  <project path="$PROJECT_DIR$/../GloSdk/glo-api" />
+                  <project path="$PROJECT_DIR$/../GloSdk/glo-ble-android" />
+                  <project path="$PROJECT_DIR$/../GloSdk/glo-cloud-android" />
+                </projects>
+              </build>
+            </builds>
+          </compositeBuild>
+        </compositeConfiguration>
+        <option name="testRunner" value="CHOOSE_PER_TEST" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/../GloSdk" />
+            <option value="$PROJECT_DIR$/../GloSdk/glo-api" />
+            <option value="$PROJECT_DIR$/../GloSdk/glo-ble-android" />
+            <option value="$PROJECT_DIR$/../GloSdk/glo-cloud-android" />
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/app" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

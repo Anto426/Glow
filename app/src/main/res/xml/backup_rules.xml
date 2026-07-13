@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="glo_cloud_session.xml" />
+    <exclude domain="sharedpref" path="display_message_drafts.xml" />
+    <exclude domain="sharedpref" path="session_history.xml" />
+    <exclude domain="sharedpref" path="find_my_glo_locations.xml" />
+</full-backup-content>
